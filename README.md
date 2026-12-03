@@ -42,6 +42,7 @@ See [Why](#why) and [Contributing](#contributing). Rank: This is an estimation o
 | [RemoteOK](https://remoteok.io/)                                                         | 80,000         |            | Developers                                |
 | [Himalayas](https://himalayas.app)                                                       | 200,000        |            | Designers, Developers, & Product Managers |
 | [No Fluff Jobs](https://nofluffjobs.com/#criteria=remote)                                | 200,000        |            | Developers                                |
+| [Taskade](https://www.taskade.com/jobs)                                                  | 500,000        |            | Engineers, Designers, Marketing & Growth |
 | [Golangprojects.com](https://www.golangprojects.com/golang-remote-jobs.html)             | 600,000        |            | Go/Golang jobs, filter on remote jobs     |
 | [Remotesome.com](https://www.remotesome.com/)                                            | 1,000,000      |            | Developers                                |
 | [RemoteYeah](https://remoteyeah.com/)                                                    | 2,000,000      |            | Data Scientists & Developers              |
