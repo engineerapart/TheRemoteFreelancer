@@ -136,6 +136,7 @@ Please please please contribute to the list! If you have freelance work availabl
 - https://remotework.fyi/
 - https://www.vollna.com/
 - https://remotebond.com/
+- https://covesight.com
 
 ### Bounties based and open source
 - https://gitcoin.co
