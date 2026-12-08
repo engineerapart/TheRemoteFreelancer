@@ -120,6 +120,9 @@ Please please please contribute to the list! If you have freelance work availabl
 
 ## Other resources
 
+- [QuoteBoundary](https://quoteboundary.evanguy.chatgpt.site/?utm_source=github&utm_medium=awesome_list&utm_campaign=the_remote_freelancer&utm_content=other_resources) - Browser-based toolkit for freelancers to scope projects, calculate quotes, and document change requests.
+
+
 ### Aggregators
 
 - https://findwork.dev
