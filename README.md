@@ -152,6 +152,7 @@ Please please please contribute to the list! If you have freelance work availabl
 ### Job tracking tools
 - [Upfeed](https://upfeed.io/) – Smart and personalized Upwork's feed.
 - [Upwork jobs feed tracker](https://chrome.google.com/webstore/detail/upwork-jobs-feed-tracker/gcjmekbfkkmaccloaoccfiohjnmgkddm) – Convenient way to track new jobs for Upwork freelancers.
+- [CareerBoom](https://careerboom.ai/) – AI job search workspace with global job matching, ATS resume & cover letter builder, application tracker, and Auto Apply.
 
 ## Who
 
