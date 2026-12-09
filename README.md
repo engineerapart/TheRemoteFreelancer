@@ -148,6 +148,7 @@ Please please please contribute to the list! If you have freelance work availabl
 - [HN Hiring (hnhiring.me)](http://hnhiring.me/)
 - [HNHIRING](https://hnhiring.com/) – All Jobs From Hacker News 'Who is Hiring?'.
 - [Remote Leaf](https://remoteleaf.com/) – Receive hand-picked remote jobs posted anywhere delivered straight to your inbox.
+- [RemoteAIGig](https://remoteaigig.com/) - Curated remote job aggregator featuring AI training, domain-expert, and engineering roles with transparent hourly pay rates.
 
 ### Job tracking tools
 - [Upfeed](https://upfeed.io/) – Smart and personalized Upwork's feed.
