@@ -106,7 +106,7 @@ This repo was inspired by [this Hacker News thread](https://news.ycombinator.com
 ## Contributing
 Please please please contribute to the list! If you have freelance work available or know someone who does, feel free to open a pull request to augment this list!
 
-Thank you for looking :) Good hunting!
+**New rule!** From 2026 onward, I'll be only accepting new websites with a similarweb USA rank, rounded to the first significant digit), of 500k or above. The reason for this is because there are hundreds of websites being set up daily that will only live a few weeks at most. So to keep this list high quality, I'm looking for established websites that have grown a little bit organically.
 
 ## Differences between types
 
