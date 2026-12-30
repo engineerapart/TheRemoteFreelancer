@@ -148,6 +148,7 @@ Please please please contribute to the list! If you have freelance work availabl
 - [HN Hiring (hnhiring.me)](http://hnhiring.me/)
 - [HNHIRING](https://hnhiring.com/) – All Jobs From Hacker News 'Who is Hiring?'.
 - [Remote Leaf](https://remoteleaf.com/) – Receive hand-picked remote jobs posted anywhere delivered straight to your inbox.
+- [CyberJobs.cc Part-Time Cybersecurity Contracts](https://cyberjobs.cc/part-time-cybersecurity-contracts) - Live remote hourly and per-task cybersecurity contracts for experienced security practitioners (AppSec, offensive security, cloud, SecOps, AI red-teaming), with verified weekly hours, pay, and country payout eligibility ([GitHub mirror](https://github.com/founden-bot/Part-Time-Cybersecurity-Contracts)).
 
 ### Job tracking tools
 - [Upfeed](https://upfeed.io/) – Smart and personalized Upwork's feed.
